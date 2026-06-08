@@ -1,0 +1,17 @@
+# Binary
+libretts
+
+# Build cache
+*.out
+
+# Temp / test files
+/tmp/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
